@@ -446,7 +446,7 @@
       </div>
       <div class="hero-meta-item">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-        08 a 10 de junho de 2026
+        09 a 12 de junho de 2026
       </div>
       <div class="hero-meta-item">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
@@ -546,8 +546,9 @@ const AULAS = [
       "O que realmente trava o progresso do paciente",
       "Intervenções que fazem diferença na prática"
     ],
-    releaseDate: new Date("2026-06-09T00:00:01"),
-    displayDate: "08/06/2026",
+    releaseDate: new Date("2026-06-10T00:00:01"),
+    displayDate: "09/06/2026",
+    releaseLabel: "10/06",
     link: "#" // ← coloque o link do YouTube aqui
   },
   {
@@ -559,8 +560,9 @@ const AULAS = [
       "Impactos diretos no comportamento e nos vínculos",
       "Como usar isso a favor do processo terapêutico"
     ],
-    releaseDate: new Date("2026-06-10T00:00:01"),
-    displayDate: "09/06/2026",
+    releaseDate: new Date("2026-06-11T00:00:01"),
+    displayDate: "10/06/2026",
+    releaseLabel: "11/06",
     link: "#" // ← coloque o link do YouTube aqui
   },
   {
@@ -572,8 +574,9 @@ const AULAS = [
       "Como estruturar um raciocínio clínico claro",
       "Como saber exatamente o que fazer em cada sessão"
     ],
-    releaseDate: new Date("2026-06-11T00:00:01"),
-    displayDate: "10/06/2026",
+    releaseDate: new Date("2026-06-12T00:00:01"),
+    displayDate: "11/06/2026",
+    releaseLabel: "12/06",
     link: "#" // ← coloque o link do YouTube aqui
   }
 ];
@@ -587,21 +590,21 @@ const MATERIAIS = [
     icon: "📄",
     title: "Checklist: Avaliação de TDAH no adulto",
     desc: "Roteiro prático para guiar sua avaliação clínica passo a passo.",
-    releaseDate: new Date("2026-06-09T00:00:01"),
+    releaseDate: new Date("2026-06-12T00:00:01"),
     link: "#" // ← coloque o link de download aqui
   },
   {
     icon: "📊",
     title: "Infográfico: Os 4 padrões de apego",
     desc: "Visual resumido dos estilos de apego e seus impactos terapêuticos.",
-    releaseDate: new Date("2026-06-10T00:00:01"),
+    releaseDate: new Date("2026-06-12T00:00:01"),
     link: "#"
   },
   {
     icon: "🧠",
     title: "Template: Conceituação Cognitiva",
     desc: "Modelo editável para estruturar o raciocínio clínico do seu paciente.",
-    releaseDate: new Date("2026-06-11T00:00:01"),
+    releaseDate: new Date("2026-06-12T00:00:01"),
     link: "#"
   }
 ];
@@ -625,7 +628,7 @@ function renderAulas() {
     const isBonus = aula.num === "Bônus";
     const dateLabel = avail
       ? aula.displayDate + " · Disponível"
-      : "Disponível em " + aula.displayDate + " às 00h";
+      : "Disponível em " + aula.releaseLabel + " às 00h";
 
     return `
       <div class="lesson-card ${isBonus ? 'bonus available' : avail ? 'available' : 'locked'}">
@@ -656,7 +659,7 @@ function renderAulas() {
                   <rect x="3" y="11" width="18" height="11" rx="2"/>
                   <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
                 </svg>
-                Disponível em ${aula.displayDate}
+                Disponível em ${aula.releaseLabel} às 00h
                </div>`
           }
         </div>
