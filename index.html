@@ -105,7 +105,6 @@
     max-width:1200px; margin:0 auto; padding:0 clamp(16px,4vw,40px);
     height:100%; display:flex; flex-direction:column; justify-content:center;
     padding-top:16px;
-    /* permite reordenar elementos no mobile via order: */
   }
   .hero-eyebrow {
     font-size:11px; font-weight:700; letter-spacing:0.14em;
@@ -397,10 +396,6 @@
       -webkit-mask-image:none;
       mask-image:none;
     }
-    /* empurra desc, meta e botão para depois da foto */
-    .hero-desc, .hero-meta, .btn-watch-hero { order:3; }
-    .hero-eyebrow, .hero h1 { order:1; }
-    .hero-photo { order:2; }
   }
   @media (max-width:768px) {
     .footer-channels-grid { grid-template-columns:1fr; }
